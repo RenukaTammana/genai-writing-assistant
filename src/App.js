@@ -29,7 +29,7 @@ export default function App() {
 
     try {
       const response = await fetch(
-        "https://preceding-accomplished-ministry-identifier.trycloudflare.com/generate",
+        "https://genai-writing-backend.renukatammana12.workers.dev/",
         {
           method: "POST",
           headers: {
